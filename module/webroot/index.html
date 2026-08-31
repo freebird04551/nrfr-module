@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f6f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+  <title>Nrfr Root</title>
+  <link rel="stylesheet" href="/internal/insets.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="app-bar">
+      <div>
+        <h1>Nrfr Root</h1>
+        <p class="subtitle">SIM 国家/地区与运营商名称</p>
+      </div>
+    </header>
+
+    <section id="summary" class="summary" aria-live="polite">
+      <span class="status-dot"></span>
+      <span id="summaryText">正在读取 SIM…</span>
+      <button id="retryButton" class="retry-button" type="button" hidden>重试</button>
+    </section>
+
+    <section id="simList" class="sim-list"></section>
+
+    <section class="notice">
+      <h2>说明</h2>
+      <p>点击“保存并生效”后，配置会保存在模块中，并在设备重启或 SIM 状态变化后自动重新应用。模块会覆盖 Android 电话框架向应用返回的国家/地区与运营商信息，可影响依赖这些信息进行区域判定的应用；不改变 SIM 卡数据、手机号码或实际注册网络。</p>
+    </section>
+
+  </main>
+
+  <template id="simCardTemplate">
+    <article class="sim-card">
+      <div class="card-head">
+        <div>
+          <p class="slot-label"></p>
+          <h2 class="carrier-title"></h2>
+        </div>
+        <span class="state-pill"></span>
+      </div>
+
+      <div class="current-grid" aria-label="当前配置">
+        <div><span>当前国家码</span><strong class="current-country">未覆盖</strong></div>
+        <div><span>当前名称</span><strong class="current-carrier">未覆盖</strong></div>
+      </div>
+
+      <label>
+        <span>目标国家/地区</span>
+        <select class="country-select"></select>
+      </label>
+
+      <label>
+        <span>运营商名称</span>
+        <input class="carrier-input" type="text" maxlength="64" autocomplete="off"
+               placeholder="可留空或输入自定义名称">
+      </label>
+
+      <div class="preset-row">
+        <span>快速选择</span>
+        <div class="preset-buttons"></div>
+      </div>
+
+      <div class="actions">
+        <button class="reset-button secondary" type="button">还原默认</button>
+        <button class="apply-button primary" type="button">保存并生效</button>
+      </div>
+    </article>
+  </template>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

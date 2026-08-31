@@ -1,0 +1,6 @@
+id=nrfr_root
+name=Nrfr Root
+version=0.4.8
+versionCode=17
+author=Nrfr Root contributors
+description=SIM 国家码和运营商名称覆盖模块，支持 KernelSU/APatch WebUI

@@ -1,0 +1,12 @@
+.gitattributes text eol=lf
+*.kts text eol=lf
+*.java text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+gradle.properties text eol=lf
+module/module.prop text eol=lf
+module/nrfrctl text eol=lf
+module/*.sh text eol=lf

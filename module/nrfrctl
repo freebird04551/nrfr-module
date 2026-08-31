@@ -1,0 +1,12 @@
+#!/system/bin/sh
+
+MODDIR="${0%/*}"
+BACKEND="$MODDIR/bin/nrfr.dex"
+
+if [ ! -f "$BACKEND" ]; then
+  echo '{"ok":false,"error":"模块后端文件缺失"}' >&2
+  exit 1
+fi
+
+export CLASSPATH="$BACKEND"
+exec /system/bin/app_process /system/bin nrfr.module.NrfrMain "$@"
