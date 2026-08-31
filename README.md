@@ -10,6 +10,7 @@
 - 将期望配置保存在 `/data/adb/nrfr/config.properties`
 - 开机完成或 SIM/订阅映射变化后自动重放
 - 提供 KernelSU/APatch 模块 WebUI
+- 支持模块管理器检查新版本
 - 支持逐卡还原；卸载时尝试清除活动卡槽的覆盖
 
 模块只覆盖 Android 电话框架返回的数据，不会修改实体 SIM/eSIM、IMSI、ICCID、MCC/MNC、号码或实际注册的运营商网络。
