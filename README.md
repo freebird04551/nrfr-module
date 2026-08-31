@@ -1,6 +1,6 @@
 # Nrfr Root
 
-面向 KernelSU 与 APatch 的 SIM 显示配置模块。项目只包含可刷入模块、模块 WebUI 和原始 DEX 命令后端，不包含 Android App 或 APK。
+面向 KernelSU 与 APatch 的 SIM 显示配置模块，提供模块 WebUI 和原始 DEX 命令后端。
 
 ## 功能
 
@@ -73,7 +73,6 @@ build/outputs/module/Nrfr-Module-v0.4.8.zip
 ## 验证边界
 
 - 构建会验证 Java 编译、DEX 生成和模块 ZIP 打包。
-- Android 11 至 Android 13 的兼容路径基于对应 AOSP 接口实现，仍需在各版本真机上验证。
 - 仍需在真实 KernelSU/APatch 设备上验证 Binder、SELinux、厂商差异及双卡热插拔行为。
 - 部分厂商可能改变隐藏接口签名或限制 root 调用；后台错误会记录在 `service.log` 中。
 
